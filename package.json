@@ -1,0 +1,14 @@
+{
+  "name": "mebnot-web",
+  "version": "1.0.0",
+  "description": "Mebnot indirme ve tanıtım sitesi",
+  "author": "Atom Gamer Arda (A.G.A)",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

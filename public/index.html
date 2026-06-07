@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mebnot — MEB 1. ve 2. sınıf öğretmenleri için not ve karne işlemlerini hızlandıran ücretsiz, taşınabilir yardımcı uygulama." />
+  <title>Mebnot — Öğretmen Yardımcısı</title>
+  <link rel="icon" href="/logo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-brand">
+      <img src="/logo.png" alt="Mebnot" />
+      <span>Mebnot</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#nasil">Nasıl Kullanılır</a>
+      <a href="#destek">Destek</a>
+      <a href="{{APP_URL}}" class="nav-dl" download {{APP_DISABLED}}>İndir</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img src="/logo.png" alt="Mebnot" class="hero-logo" />
+      <h1>Mebnot</h1>
+      <p class="tagline">MEB 1. ve 2. sınıf öğretmenleri için<br>not ve karne işlemlerini tek tıkla hızlandırın.</p>
+      <a href="{{APP_URL}}" class="btn-download" download {{APP_DISABLED}}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Windows için İndir
+      </a>
+      <p class="sub">Ücretsiz • Kurulum gerektirmez • Taşınabilir (.exe)</p>
+    </section>
+
+    <!-- Nasıl Kullanılır -->
+    <section id="nasil" class="section">
+      <h2>Nasıl Kullanılır?</h2>
+      <p class="section-intro">Yalnızca birkaç adım — bilgisayar bilgisi gerektirmez.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-no">1</div>
+          <h3>İndirin</h3>
+          <p>Yukarıdaki <b>“Windows için İndir”</b> düğmesine tıklayın. Dosya bilgisayarınıza <b>Mebnot.exe</b> olarak iner.</p>
+        </div>
+        <div class="step">
+          <div class="step-no">2</div>
+          <h3>Çalıştırın</h3>
+          <p>İnen dosyaya <b>çift tıklayın</b>. Kurulum yoktur, doğrudan açılır. (Windows uyarı verirse “Yine de çalıştır”ı seçin.)</p>
+        </div>
+        <div class="step">
+          <div class="step-no">3</div>
+          <h3>Profilinizi seçin</h3>
+          <p>Açılan pencerede <b>Chrome profilinizi</b> seçin (genelde “Default”). Chrome açıksa uygulama sizi uyarır.</p>
+        </div>
+        <div class="step">
+          <div class="step-no">4</div>
+          <h3>Araçları ekleyin</h3>
+          <p>İstediğiniz araçları işaretleyip <b>“Chrome’a Ekle”</b> deyin. Zaten ekli olanlar “✓ Zaten ekli” olarak görünür.</p>
+        </div>
+        <div class="step">
+          <div class="step-no">5</div>
+          <h3>Chrome’da kullanın</h3>
+          <p>Chrome’u açın, <b>Ctrl + Shift + B</b> ile yer imi çubuğunu gösterin ve <b>“Mebnot”</b> klasöründen araca tıklayın.</p>
+        </div>
+        <div class="step">
+          <div class="step-no">✓</div>
+          <h3>Hazır!</h3>
+          <p>Artık not, karne görüşü ve gelişim düzeyi işlemlerini tek tıkla yapabilirsiniz. Kolay gelsin. 🎉</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destek -->
+    <section id="destek" class="section support" {{PHONE_BLOCK}}>
+      <h2>Telefon Desteği</h2>
+      <p class="section-intro">Takıldığınız bir yer mi var? Bizi arayın, yardımcı olalım.</p>
+      <div class="support-card">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a12 12 0 0 0 5.6 5.6l1.9-1.9c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1A16 16 0 0 1 4 6c0-.6.4-1 1-1h3.1c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1l-1.8 1.3z" fill="currentColor"/></svg>
+        <div>
+          <span class="support-label">Destek Hattı</span>
+          <a class="support-phone" href="tel:{{PHONE_CLEAN}}">{{PHONE}}</a>
+        </div>
+        <a class="support-wa" href="https://wa.me/{{PHONE_WA}}" target="_blank" rel="noopener">WhatsApp’tan Yaz</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="/logo.png" alt="" />
+    <p><b>Mebnot</b> — Atom Gamer Arda (A.G.A) tarafından yapılmıştır.</p>
+    <p class="small">MEB öğretmenleri için ücretsiz yardımcı uygulama.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Coolify, bu projeyi Nixpacks ile otomatik derler.
+# Node sürümünü sabitleyip başlangıç komutunu açıkça belirtiyoruz.
+
+[phases.setup]
+nixPkgs = ["nodejs_20"]
+
+# Bağımlılık yok; install/build adımına gerek yok.
+[phases.install]
+cmds = ["echo 'Bagimlilik yok — atlaniyor'"]
+
+[start]
+cmd = "node server.js"
